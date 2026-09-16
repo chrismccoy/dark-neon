@@ -1,0 +1,15 @@
+{
+    "name": "dark-neon",
+    "version": "1.0.0",
+    "description": "Build for the Dark Neon WordPress theme.",
+    "private": true,
+    "scripts": {
+        "build": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --minify",
+        "watch": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --watch"
+    },
+    "devDependencies": {
+        "prettier": "^3.9.6",
+        "prettier-plugin-tailwindcss": "^0.8.1",
+        "tailwindcss": "^3.4.17"
+    }
+}
